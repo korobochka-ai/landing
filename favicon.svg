@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8.96 -95.96 447.92 447.92">
-  <style>path{fill:#2a7dbd}@media (prefers-color-scheme:dark){path{fill:#5aa8e0}}</style>
-  <path d="M190 20H382A28 28 0 0 1 382 76H150Z M130 100H282A28 28 0 0 1 282 156H90Z M70 180H182A28 28 0 0 1 182 236H30Z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14.08" fill="#123f31"/><path transform="translate(-7.50 8.49) scale(0.1837)" d="M175 165.6L248 75.8L308.3 75.8L252.9 139.5L312.5 236L248 236L216.2 181.6L168.9 236L117.5 236L117.5 20L175 20Z" fill="#f3efe8"/></svg>
